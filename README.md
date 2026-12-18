@@ -45,5 +45,5 @@ cd client && npm install && npm run dev
 
 ## GitHub Secrets & Variables
 
-- **Secrets:** `AWS_ROLE_ARN`, `CLOUDFRONT_DISTRIBUTION_ID`, `EC2_HOST`, `EC2_SSH_KEY`
+- **Secrets:** `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `CLOUDFRONT_DISTRIBUTION_ID`, `EC2_HOST`, `EC2_SSH_KEY`
 - **Variables:** `AWS_REGION` (`us-east-1`), `S3_BUCKET_NAME`, `EC2_USER` (`ubuntu`), `VITE_API_BASE_URL` (leave empty)
